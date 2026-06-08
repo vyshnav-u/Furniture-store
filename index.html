@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- font awesome -->
+    <link rel=" stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+        <a class="brand" href="">
+            <!-- brand -->
+            <i id="logo" class="fa-solid fa-atom"></i>
+            <span class="brandName">Atom</span>
+        </a>
+        <!-- checkbox -->
+        <input type="checkbox" id="check">
+        <!-- label include 2 icons -->
+        <label for="check" class="icons">
+            <!-- menu icon -->
+            <i id="menuIcon" class="fa-solid fa-ellipsis"></i>
+            <!-- close icon -->
+            <i id="cancelIcon" class="fa-regular fa-circle-xmark"></i>
+        </label>
+
+        <!-- links -->
+        <ul class="navLinks">
+            <li class="links"><a href="" class="link">Home</a></li>
+            <li class="links"><a href="" class="link">Products</a></li>
+            <li class="links"><a href="" class="link">About</a></li>
+            <li class="links"><a href="" class="link">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- hero section -->
+    <section id="home" class="hero"> <!-- tecxt content -->
+        <div class="heroText">
+            <h1 id="heroTitle">Modern Furniture For Your Home</h1>
+            <p id="heroPara">Discover stylish and comfortabe furniture for your living room,bedroom and office</p>
+            <button class="heroButton">Shop Now</button>
+        </div>
+        <!-- image content -->
+        <div class="heroImage">
+            <img id="furnitureImg" src="./img/ChatGPT Image Jun 2, 2026, 12_54_18 PM.png" alt="no image">
+        </div>
+
+    </section>
+    <!-- product section -->
+    <section id="products" class="products">
+        <!-- heading -->
+        <h2 class="productHead">Our Products</h2>
+        <!-- product container -->
+        <div class="productContainer">
+            <!-- card 1 -->
+            <div class="card">
+                <!-- image -->
+                <img class="cardImg" src="./img/Modern Minimalist Chair.png" alt="">
+                <!-- product name -->
+                <h3 class="productName">Wooden Chair</h3>
+                <!-- price -->
+                <p class="price">$120</p>
+                <!-- button -->
+                <button class="heroButton">Buy Now</button>
+            </div>
+            <!-- card 2 -->
+            <div class="card">
+                <!-- image -->
+                <img class="cardImg" src="./img/Minimalist Dining Area.png" alt="">
+                <!-- product name -->
+                <h3 class="productName">Dining Area</h3>
+                <!-- price -->
+                <p class="price">$120</p>
+                <!-- button -->
+                <button class="heroButton">Buy Now</button>
+            </div>
+            <!-- card 3 -->
+            <div class="card">
+                <!-- image -->
+                <img class="cardImg" src="./img/Modern Black Sofa.png" alt="">
+                <!-- product name -->
+                <h3 class="productName">Sofa</h3>
+                <!-- price -->
+                <p class="price">$120</p>
+                <!-- button -->
+                <button class="heroButton">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+    <!-- banner section -->
+    <section id="about" class="banner">
+        <!-- heading -->
+        <h2 class="absoluteHead">About Us</h2>
+        <p class="aboutPara">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, sequi aliquam tempora
+            nobis sapiente quo cum aperiam sit placeat voluptas repellendus saepe, blanditiis molestiae. Tenetur
+            voluptates dolore qui laborum sapiente.
+            Nam iste explicabo eum necessitatibus commodi mollitia dolore culpa, tempore omnis cum voluptas magnam,
+            placeat similique facere modi delectus dolorem a corrupti, labore voluptate reprehenderit nobis. Obcaecati
+            illum cupiditate repellat!
+            Praesentium eaque hic minus dolor voluptatum cumque impedit. Fugit quaerat suscipit voluptas dolore, maiores
+            itaque eos nihil inventore? Eveniet voluptatem tenetur modi facere fugiat ad neque minus laborum recusandae
+            harum.</p>
+        <button class="heroButton classButton">Lets Talk</button>
+
+    </section>
+    <!-- footer -->
+    <section class="contact" id="contact">
+        <!-- contactText -->
+        <div class="contactText">
+            <h3 class="contactHead">Contact US</h3>
+            <h4 class="contactPh">+900000</h4>
+            <p class="contactMail">info@gmail.com</p>
+            <!-- icons -->
+            <div class="socialIcons">
+                <a class="smLink" href="" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a class="smLink" href=""><i class="fa-brands fa-twitter"></i></a>
+                <a class="smLink" href=""><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+        </div>
+        <!-- subscribe -->
+        <div class="subscribe">
+            <h3>Join Our Mail List</h3>
+            <div class="box">
+                <input type="text" placeholder="Email" class="subInput">
+                <button class="subButton">Subscribe</button>
+            </div>
+        </div>
+
+    </section>
+    <!-- footer -->
+
+
+
+</body>
+
+</html>
