@@ -7,6 +7,8 @@
     <title>Document</title>
     <!-- stylesheet -->
     <link rel="stylesheet" href="./style.css">
+    <!-- AOS cdn -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!-- font awesome -->
     <link rel=" stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
@@ -47,13 +49,13 @@
     </nav>
     <!-- hero section -->
     <section id="home" class="hero"> <!-- tecxt content -->
-        <div class="heroText">
+        <div  class="heroText">
             <h1 id="heroTitle">Modern Furniture For Your Home</h1>
             <p id="heroPara">Discover stylish and comfortabe furniture for your living room,bedroom and office</p>
             <button class="heroButton">Shop Now</button>
         </div>
         <!-- image content -->
-        <div class="heroImage">
+        <div data-aos="fade-up" data-aos-duration="3000" class="heroImage">
             <img id="furnitureImg" src="./img/ChatGPT Image Jun 2, 2026, 12_54_18 PM.png" alt="no image">
         </div>
 
@@ -145,5 +147,10 @@
 
 
 </body>
+<!-- aos script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
 
 </html>
